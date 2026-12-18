@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AffirmationsApp</string>
+    <string name="affirmation1">I am capable of tackling whatever comes my way.</string>
+    <string name="affirmation2">Every day brings a fresh opportunity to learn and grow.</string>
+    <string name="affirmation3">Small steady steps lead to big achievements.</string>
+    <string name="affirmation4">Calm focus helps me solve complex problems clearly.</string>
+    <string name="affirmation5">I trust my ability to build and improve over time.</string>
+    <string name="affirmation6">Consistency matters more than perfection.</string>
+</resources>
