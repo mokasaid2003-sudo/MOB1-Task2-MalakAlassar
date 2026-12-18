@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Courses List</string>
+    <string name="topic_architecture">Architecture</string>
+    <string name="topic_crafts">Crafts</string>
+    <string name="topic_design">Design</string>
+    <string name="topic_fashion">Fashion</string>
+    <string name="topic_photography">Photography</string>
+    <string name="topic_tech">Tech</string>
+    <string name="courses_count">%1$d courses</string>
+    <string name="icon_description">Courses icon</string>
+</resources>
